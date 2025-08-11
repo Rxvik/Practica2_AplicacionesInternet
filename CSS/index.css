@@ -1,0 +1,42 @@
+/*
+primary: #7F55B1
+secondary: #9B7EBD
+light: #F49BAB
+info: #FFE1E0
+*/
+
+.bg-primary {
+    background-color: #7F55B1;
+}
+.bg-secondary {
+    background-color: #9B7EBD;
+}
+.bg-light {
+    background-color: #F49BAB;
+}
+.bg-info {
+    background-color: #FFE1E0;
+}
+
+.text-primary {
+    color: #7F55B1;
+}
+.text-secondary {
+    color: #9B7EBD;
+}
+.text-light {
+    color: #F49BAB;
+}
+.text-info {
+    color: #FFE1E0;
+}
+
+.text-white {
+    color: white;
+}
+.text-center {
+    text-align: center;
+}
+.w-200 {
+    width: 200px;
+}
